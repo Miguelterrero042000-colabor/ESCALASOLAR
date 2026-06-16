@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Escala Solar — Gestión de Proyectos</title>
+<link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+<div id="loginScreen" class="login-wrap">
+  <div class="login-box">
+    <div class="login-logo">☀️</div>
+    <div class="login-title">Escala Solar</div>
+    <div class="login-sub">Gestión de Proyectos</div>
+    <label class="field-label">Nombre</label>
+    <input id="loginName" class="input" placeholder="Tu nombre completo" autocomplete="off">
+    <label class="field-label">Contraseña</label>
+    <input id="loginPass" class="input" type="password" placeholder="••••">
+    <div id="loginError" class="error-msg" style="display:none"></div>
+    <button id="loginBtn" class="btn btn-primary btn-full" onclick="doLogin()">Entrar</button>
+    <div style="font-size:11px;color:#94a3b8;text-align:center;margin-top:16px">v1.0 — Escala Solar Energías Renovables</div>
+  </div>
+</div>
+<div id="appScreen" class="app">
+  <div class="header">
+    <div><div class="header-title">☀️ Escala Solar</div><div class="header-sub" id="headerUser"></div></div>
+    <div><button class="header-btn" onclick="refreshModule()">↻</button><button class="header-btn" onclick="doLogout()">Salir</button></div>
+  </div>
+  <div class="content" id="mainContent">
+    <div id="mod-dashboard" class="module"></div>
+    <div id="mod-proyectos" class="module"></div>
+    <div id="mod-ot" class="module"></div>
+    <div id="mod-ing" class="module"></div>
+    <div id="mod-tec" class="module"></div>
+    <div id="mod-almacen" class="module"></div>
+    <div id="mod-comunicados" class="module"></div>
+    <div id="mod-accesos" class="module"></div>
+  </div>
+  <div class="nav" id="navBar"></div>
+</div>
+<script src="/static/js/app.js"></script>
+</body>
+</html>
